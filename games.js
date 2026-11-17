@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "ネコと暮らす",
+    "desc": "保護猫を迎えて、現実の時間で一緒に暮らすネコの生活シミュレーター。",
+    "title_en": "Living with Cats",
+    "desc_en": "A cat life simulator where you adopt a rescue cat and live together in real time.",
+    "page": "games/neko-kurashi/",
+    "url": "https://caprame.com/neko-kurashi/",
+    "image": "images/neko-kurashi.jpg",
+    "color": "#f6f2ea"
+  },
+  {
     "title": "サモンディフェンス",
     "desc": "カードから魔物を召喚して道を守る、卓上遊戯風のタワーディフェンス。",
     "title_en": "Summon Defense",
