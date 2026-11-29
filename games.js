@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "グリッドグリモワール",
+    "desc": "魔物の札を集めて悪魔を倒す、4×5盤面のローグライクカードゲーム。",
+    "title_en": "GridGrimoire",
+    "desc_en": "A roguelike card game on a 4×5 board where you collect monster cards to defeat demons.",
+    "page": "games/gridgrimoire/",
+    "url": "https://caprame.com/GridGrimoire/",
+    "image": "images/gridgrimoire.jpg",
+    "color": "#120d17"
+  },
+  {
     "title": "ネコと暮らす",
     "desc": "保護猫を迎えて、現実の時間で一緒に暮らすネコの生活シミュレーター。",
     "title_en": "Living with Cats",

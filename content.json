@@ -368,6 +368,52 @@
   ],
   "games": [
     {
+      "slug": "gridgrimoire",
+      "url": "https://caprame.com/GridGrimoire/",
+      "image": "gridgrimoire.jpg",
+      "color": "#120d17",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/GridGrimoire/",
+          "ja": "遊ぶ",
+          "en": "Play"
+        }
+      ],
+      "ja": {
+        "title": "グリッドグリモワール",
+        "tile": "魔物の札を集めて悪魔を倒す、4×5盤面のローグライクカードゲーム。",
+        "lead": "魔物の札を集めて悪魔を倒す、4×5盤面のローグライクカードゲームです。",
+        "when": [],
+        "howto": [
+          "召喚すると、山札の札が4×5の盤面にランダムに並びます。並んだ札の攻撃力の合計が、悪魔へのダメージになります。",
+          "悪魔ごとに5ターン以内に倒せなければゲームオーバーです。倒すとレリックを1つ選べます。",
+          "ターンの終わりに、3枚の候補から1枚を選んで山札に加えます。"
+        ],
+        "features": [],
+        "env": "スマホ・PCのブラウザ",
+        "data": "設定はこの端末のブラウザの中に保存されます。",
+        "language": "日本語のみ",
+        "howto_label": "遊び方"
+      },
+      "en": {
+        "title": "GridGrimoire",
+        "tile": "A roguelike card game on a 4×5 board where you collect monster cards to defeat demons.",
+        "lead": "A roguelike card game on a 4×5 board where you collect monster cards to defeat demons.",
+        "when": [],
+        "howto": [
+          "When you summon, cards from your deck are placed at random on the 4×5 board. The total attack of the cards on the board is your damage to the demon.",
+          "If you can't defeat a demon within 5 turns, the game is over. Each demon you defeat lets you choose one relic.",
+          "At the end of each turn, choose one of three cards to add to your deck."
+        ],
+        "features": [],
+        "env": "Phone and desktop browsers",
+        "data": "Settings are stored in this device's browser.",
+        "language": "Japanese only",
+        "howto_label": "How to play"
+      }
+    },
+    {
       "slug": "neko-kurashi",
       "url": "https://caprame.com/neko-kurashi/",
       "image": "neko-kurashi.jpg",
