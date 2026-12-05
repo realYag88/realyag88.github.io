@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "Systems Rebellion 〜CROWN & BLOOD〜",
+    "desc": "昼側と夜側の顔を持つカードで戦う、2人対戦カードゲームの試作版。",
+    "title_en": "Systems Rebellion ~CROWN & BLOOD~",
+    "desc_en": "A prototype two-player card game played with cards that have a day side and a night side.",
+    "page": "games/systems-rebellion/",
+    "url": "https://caprame.com/SystemsRebellion/",
+    "image": "images/systems-rebellion.jpg",
+    "color": "#120d0b"
+  },
+  {
     "title": "グリッドグリモワール",
     "desc": "魔物の札を集めて悪魔を倒す、4×5盤面のローグライクカードゲーム。",
     "title_en": "GridGrimoire",

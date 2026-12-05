@@ -368,6 +368,54 @@
   ],
   "games": [
     {
+      "slug": "systems-rebellion",
+      "url": "https://caprame.com/SystemsRebellion/",
+      "image": "systems-rebellion.jpg",
+      "color": "#120d0b",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/SystemsRebellion/",
+          "ja": "遊ぶ",
+          "en": "Play"
+        }
+      ],
+      "ja": {
+        "title": "Systems Rebellion 〜CROWN & BLOOD〜",
+        "tile": "昼側と夜側の顔を持つカードで戦う、2人対戦カードゲームの試作版。",
+        "lead": "昼側と夜側の顔を持つカードで、CPUと対戦するカードゲームの試作版です。",
+        "when": [],
+        "howto": [
+          "手札2枚から1枚選んで出します。コインを投げて、昼側か夜側かが決まります。",
+          "勲章を1つ払うと反逆して、カードの上下を入れ替えられます。",
+          "数値の大きい方が勝ち、勲章を1つ得ます。夜側を出すと返り血を1つ受けます。",
+          "7ラウンド後、場の昼側と夜側の多い方で時代が決まり、返り血が+1点か−1点になります。"
+        ],
+        "features": [],
+        "env": "スマホ・PCのブラウザ",
+        "data": "設定と対CPU戦績はこの端末のブラウザの中に保存されます。",
+        "language": "日本語のみ",
+        "howto_label": "遊び方"
+      },
+      "en": {
+        "title": "Systems Rebellion ~CROWN & BLOOD~",
+        "tile": "A prototype two-player card game played with cards that have a day side and a night side.",
+        "lead": "A prototype card game against the CPU, played with cards that have a day side and a night side.",
+        "when": [],
+        "howto": [
+          "Choose one of the two cards in your hand and play it. A coin toss decides whether it is played day side or night side.",
+          "Pay one medal to rebel and turn your card upside down.",
+          "The higher number wins and gets one medal. Playing the night side gives you one blood.",
+          "After 7 rounds, whichever side, day or night, is face up more often on the board decides the era, and each blood is worth +1 or −1 point."
+        ],
+        "features": [],
+        "env": "Phone and desktop browsers",
+        "data": "Settings and your record against the CPU are stored in this device's browser.",
+        "language": "Japanese only",
+        "howto_label": "How to play"
+      }
+    },
+    {
       "slug": "gridgrimoire",
       "url": "https://caprame.com/GridGrimoire/",
       "image": "gridgrimoire.jpg",
