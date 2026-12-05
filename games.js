@@ -5,9 +5,9 @@
 */
 const GAMES = [
   {
-    "title": "Systems Rebellion 〜CROWN & BLOOD〜",
+    "title": "The Rebellion ―宿命と反逆―",
     "desc": "昼側と夜側の顔を持つカードで戦う、2人対戦カードゲームの試作版。",
-    "title_en": "Systems Rebellion ~CROWN & BLOOD~",
+    "title_en": "The Rebellion ―CROWN & BLOOD―",
     "desc_en": "A prototype two-player card game played with cards that have a day side and a night side.",
     "page": "games/systems-rebellion/",
     "url": "https://caprame.com/SystemsRebellion/",

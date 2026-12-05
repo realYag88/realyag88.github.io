@@ -381,7 +381,7 @@
         }
       ],
       "ja": {
-        "title": "Systems Rebellion 〜CROWN & BLOOD〜",
+        "title": "The Rebellion ―宿命と反逆―",
         "tile": "昼側と夜側の顔を持つカードで戦う、2人対戦カードゲームの試作版。",
         "lead": "昼側と夜側の顔を持つカードで、CPUと対戦するカードゲームの試作版です。",
         "when": [],
@@ -398,7 +398,7 @@
         "howto_label": "遊び方"
       },
       "en": {
-        "title": "Systems Rebellion ~CROWN & BLOOD~",
+        "title": "The Rebellion ―CROWN & BLOOD―",
         "tile": "A prototype two-player card game played with cards that have a day side and a night side.",
         "lead": "A prototype card game against the CPU, played with cards that have a day side and a night side.",
         "when": [],
