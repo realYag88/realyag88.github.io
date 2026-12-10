@@ -600,6 +600,31 @@ a.note-tag:hover { color: var(--accent); }
 .prose .embed { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--surface); }
 .prose .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .prose .table-wrap { overflow-x: auto; }
+
+/* 記事の中で画像を横に並べる枠 */
+.prose .note-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 24px; }
+.prose .note-grid-1 { grid-template-columns: minmax(0, 1fr); max-width: 260px; }
+.prose .note-grid img { width: 100%; }
+
+/* 記事の中の商品リンク(SUZURI など) */
+.prose .shop-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 24px; }
+.prose .shop-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  overflow: hidden;
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+.prose .shop-card:hover { border-color: var(--accent); }
+.prose .shop-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.prose .shop-card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 0; background: #fff; }
+.prose .shop-card-text { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; line-height: 1.6; }
+.prose .shop-card-title { font-family: var(--mincho); font-weight: 700; font-size: 15px; color: var(--text); }
+.prose .shop-card:hover .shop-card-title { color: var(--accent); }
+.prose .shop-card-sub { font-size: 12px; color: var(--muted); }
 .prose table { border-collapse: collapse; font-size: 14px; min-width: 100%; }
 .prose th, .prose td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .prose th { color: var(--text); font-weight: 700; border-bottom-color: var(--muted); }

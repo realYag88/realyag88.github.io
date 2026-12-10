@@ -16,6 +16,7 @@ Notes(ブログ)のページを作ります。build.py から呼ばれるので�
     - CG Tips
     - After Effects
   description: 一覧やSNSで出る説明(省略すると本文の頭から自動で作る)
+  image: 一覧のサムネイルとSNSの画像(省略すると本文の最初の画像)
   ---
 
 ■ 本文(Markdown)
@@ -207,7 +208,8 @@ def load_posts():
             "slug": slug, "title": str(meta.get("title") or base), "date": date,
             "tags": to_tags(meta.get("tags")), "body": body,
             "desc": str(meta.get("description") or "").strip() or plain_text(body),
-            "image": first_img.group(1) if first_img else "",
+            # image を書いた記事はそれを一覧のサムネイルとSNSの画像に使う
+            "image": str(meta.get("image") or "").strip() or (first_img.group(1) if first_img else ""),
             "asset_dir": asset_dir,
         })
     seen = set()
