@@ -462,6 +462,54 @@
       }
     },
     {
+      "slug": "guriguru",
+      "url": "https://caprame.com/GuriGuru/",
+      "image": "guriguru.jpg",
+      "color": "#0b0710",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/GuriGuru/",
+          "ja": "遊ぶ",
+          "en": "Play"
+        }
+      ],
+      "ja": {
+        "title": "グリグル",
+        "tile": "勇者として12のダンジョンを進み、魔王に挑むスロットRPG。",
+        "lead": "勇者として12のダンジョンを進み、魔王に挑むスロットRPGです。",
+        "when": [],
+        "howto": [
+          "「すすむ」で1層進みます。HP・Attack・Defense・Magic・Speed・Luckの6つがスロットで伸びます。",
+          "3層で師匠、6層で行き先、9層で禁忌の書を選びます。",
+          "虹が出ると覚醒することがあります。覚醒中は大きく伸びやすくなります。",
+          "12層の先で魔王と戦い、同じ日に旅立った勇者1万人の中の順位が出ます。"
+        ],
+        "features": [],
+        "env": "スマホ・PCのブラウザ",
+        "data": "遊んだ回数と最高順位はこの端末のブラウザの中に保存されます。",
+        "language": "日本語のみ",
+        "howto_label": "遊び方"
+      },
+      "en": {
+        "title": "GuriGuru",
+        "tile": "A slot-machine RPG where you travel through 12 dungeons as a hero to face the Demon King.",
+        "lead": "A slot-machine RPG where you travel through 12 dungeons as a hero to face the Demon King.",
+        "when": [],
+        "howto": [
+          "Tap \"すすむ\" (advance) to go down one floor. Your six stats (HP, Attack, Defense, Magic, Speed, Luck) grow by slot reels.",
+          "Choose a mentor on floor 3, a route on floor 6 and the forbidden book on floor 9.",
+          "A rainbow can trigger an awakening. While awakened, stats grow much faster.",
+          "Fight the Demon King after floor 12 and see your rank among the 10,000 heroes who set out the same day."
+        ],
+        "features": [],
+        "env": "Phone and desktop browsers",
+        "data": "Play count and best rank are stored in this device's browser.",
+        "language": "Japanese only",
+        "howto_label": "How to play"
+      }
+    },
+    {
       "slug": "neko-kurashi",
       "url": "https://caprame.com/neko-kurashi/",
       "image": "neko-kurashi.jpg",

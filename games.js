@@ -25,6 +25,16 @@ const GAMES = [
     "color": "#120d17"
   },
   {
+    "title": "グリグル",
+    "desc": "勇者として12のダンジョンを進み、魔王に挑むスロットRPG。",
+    "title_en": "GuriGuru",
+    "desc_en": "A slot-machine RPG where you travel through 12 dungeons as a hero to face the Demon King.",
+    "page": "games/guriguru/",
+    "url": "https://caprame.com/GuriGuru/",
+    "image": "images/guriguru.jpg",
+    "color": "#0b0710"
+  },
+  {
     "title": "ネコと暮らす",
     "desc": "保護猫を迎えて、現実の時間で一緒に暮らすネコの生活シミュレーター。",
     "title_en": "Living with Cats",
