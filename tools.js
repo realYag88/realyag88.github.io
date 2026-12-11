@@ -73,5 +73,15 @@ const TOOLS = [
     "url": "https://caprame.com/tools/rename-tool/",
     "image": "images/rename-tool.jpg",
     "color": "#262a30"
+  },
+  {
+    "title": "Neuralaxy",
+    "desc": "一覧を持たず、タグで呼び出すメモアプリ。",
+    "title_en": "Neuralaxy",
+    "desc_en": "A note app with no list view. Notes are called up by tag. (Japanese UI)",
+    "page": "tools/neuralaxy/",
+    "url": "https://caprame.com/neuralaxy/",
+    "image": "images/neuralaxy.jpg",
+    "color": "#1a1836"
   }
 ];

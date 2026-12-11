@@ -364,6 +364,58 @@
         "data": "",
         "note": "No installation needed. Unzip it and double-click RenameTool.bat."
       }
+    },
+    {
+      "slug": "neuralaxy",
+      "url": "https://caprame.com/neuralaxy/",
+      "image": "neuralaxy.jpg",
+      "color": "#1a1836",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/neuralaxy/",
+          "ja": "開く",
+          "en": "Open"
+        }
+      ],
+      "ja": {
+        "title": "Neuralaxy",
+        "tile": "一覧を持たず、タグで呼び出すメモアプリ。",
+        "lead": "一覧を持たず、タグで呼び出すメモアプリ。\n日記でもアイデアでも、タグを付けてしまっておき、タグで取り出します。",
+        "when": [
+          "アイデアや日記を、整理を気にせずどんどん書き溜めたい時",
+          "前に書いたことを、タグから思い出したい時"
+        ],
+        "howto": [
+          "右下の「＋」で記事を作ります。タグを1つ以上付けると保存できます。",
+          "検索欄にタグを入力して候補から選ぶと、そのタグの記事が新しい順に並びます。",
+          "タグを続けて選ぶと、すべてのタグが付いた記事に絞り込みます。",
+          "記事を開いて「編集」から、書き換えと削除ができます。",
+          "設定にタグの一覧があります。タグの名前の変更と、既存のタグへの統合ができます。"
+        ],
+        "features": [],
+        "env": "スマホ・PCのブラウザ",
+        "data": "記事はこの端末のブラウザの中に保存されます。"
+      },
+      "en": {
+        "title": "Neuralaxy",
+        "tile": "A note app with no list view. Notes are called up by tag. (Japanese UI)",
+        "lead": "A note app with no list view. Notes are called up by tag.\nWrite diary entries or ideas, tag them, and retrieve them by tag.",
+        "when": [
+          "When you want to keep writing down ideas and diary entries without worrying about organizing them",
+          "When you want to recall something you wrote before from its tags"
+        ],
+        "howto": [
+          "Create a note with the + button. You can save once it has at least one tag.",
+          "Type a tag in the search box and pick a suggestion to list its notes, newest first.",
+          "Pick more tags to narrow down to notes that have all of them.",
+          "Open a note and tap edit to change or delete it.",
+          "The settings screen lists all tags. You can rename a tag or merge it into an existing one."
+        ],
+        "features": [],
+        "env": "Phone and desktop browsers",
+        "data": "Notes are saved in this device's browser."
+      }
     }
   ],
   "games": [
