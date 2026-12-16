@@ -440,8 +440,9 @@
         "howto": [
           "画面下の舵輪を回すと、ギアでつながったリングとパドルが回ります。",
           "ボールには外向きの重力がかかります。パドルで打ち返して、中央のブロックを壊します。",
-          "時間が経つと中心から新しいリングが生まれ、外へ押し出されます。赤い線に届くとゲームオーバーです。",
-          "壊したブロックから出る経験値の粒をパドルで拾うと、レベルが上がり装備を選べます。"
+          "時間が経つと中心から新しいリングが生まれ、外へ押し出されます。赤い線に届くと残機を1つ使って最外周のリングが消え、残機がなくなるとゲームオーバーです。",
+          "壊したブロックから出る経験値の粒をパドルで拾うと、レベルが上がり装備を選べます。",
+          "壊したブロックから時々カプセルが出ます。パドルで拾うと、まとめてブロックを壊す・残機が増える・パドルが1周つながる・1回だけ球を防ぐ、のどれかの効果が出ます。"
         ],
         "features": [
           "PCでは ← → キーで回転、スペースキーで発射。"
@@ -459,8 +460,9 @@
         "howto": [
           "Turn the wheel at the bottom of the screen to rotate the geared ring and the paddle.",
           "The ball is pulled outward. Hit it back with the paddle to break the blocks in the middle.",
-          "Over time, new rings appear from the center and push the others outward. The game ends when they reach the red line.",
-          "Catch the experience orbs from broken blocks with the paddle to level up and choose equipment."
+          "Over time, new rings appear from the center and push the others outward. When they reach the red line, one life is used to clear the outermost ring. The game ends when you run out of lives.",
+          "Catch the experience orbs from broken blocks with the paddle to level up and choose equipment.",
+          "Broken blocks sometimes drop capsules. Catch one with the paddle to clear blocks at once, gain a life, turn the paddle into a full circle, or block one fall."
         ],
         "features": [
           "On PC, use the left and right arrow keys to rotate and the space bar to launch."
