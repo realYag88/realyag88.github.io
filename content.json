@@ -420,6 +420,58 @@
   ],
   "games": [
     {
+      "slug": "ring-break",
+      "url": "https://caprame.com/RingBreak/",
+      "image": "ring-break.jpg",
+      "color": "#1c202a",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/RingBreak/",
+          "ja": "遊ぶ",
+          "en": "Play"
+        }
+      ],
+      "ja": {
+        "title": "RING BREAK",
+        "tile": "外向きの重力がかかる球で、中心から迫るリングを崩す円形のブロック崩し。",
+        "lead": "外向きの重力がかかる球で、中心から迫るリングを崩す円形のブロック崩しです。",
+        "when": [],
+        "howto": [
+          "画面下の舵輪を回すと、ギアでつながったリングとパドルが回ります。",
+          "ボールには外向きの重力がかかります。パドルで打ち返して、中央のブロックを壊します。",
+          "時間が経つと中心から新しいリングが生まれ、外へ押し出されます。赤い線に届くとゲームオーバーです。",
+          "壊したブロックから出る経験値の粒をパドルで拾うと、レベルが上がり装備を選べます。"
+        ],
+        "features": [
+          "PCでは ← → キーで回転、スペースキーで発射。"
+        ],
+        "env": "スマホ・PCのブラウザ(インストール不要)",
+        "data": "ベストスコアはこの端末のブラウザの中に保存されます。",
+        "language": "日本語のみ",
+        "howto_label": "遊び方"
+      },
+      "en": {
+        "title": "RING BREAK",
+        "tile": "A circular block breaker where a ball pulled outward breaks rings closing in from the center.",
+        "lead": "A circular block breaker where a ball pulled outward breaks rings closing in from the center.",
+        "when": [],
+        "howto": [
+          "Turn the wheel at the bottom of the screen to rotate the geared ring and the paddle.",
+          "The ball is pulled outward. Hit it back with the paddle to break the blocks in the middle.",
+          "Over time, new rings appear from the center and push the others outward. The game ends when they reach the red line.",
+          "Catch the experience orbs from broken blocks with the paddle to level up and choose equipment."
+        ],
+        "features": [
+          "On PC, use the left and right arrow keys to rotate and the space bar to launch."
+        ],
+        "env": "Phone and desktop browsers (no install)",
+        "data": "Your best score is stored in this device's browser.",
+        "language": "Japanese only",
+        "howto_label": "How to play"
+      }
+    },
+    {
       "slug": "systems-rebellion",
       "url": "https://caprame.com/SystemsRebellion/",
       "image": "systems-rebellion.jpg",

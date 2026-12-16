@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "RING BREAK",
+    "desc": "外向きの重力がかかる球で、中心から迫るリングを崩す円形のブロック崩し。",
+    "title_en": "RING BREAK",
+    "desc_en": "A circular block breaker where a ball pulled outward breaks rings closing in from the center.",
+    "page": "games/ring-break/",
+    "url": "https://caprame.com/RingBreak/",
+    "image": "images/ring-break.jpg",
+    "color": "#1c202a"
+  },
+  {
     "title": "The Rebellion ―宿命と反逆―",
     "desc": "昼側と夜側の顔を持つカードで戦う、2人対戦カードゲームの試作版。",
     "title_en": "The Rebellion ―CROWN & BLOOD―",
