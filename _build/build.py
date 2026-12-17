@@ -228,6 +228,7 @@ def page_html(section, it):
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="/style.css">
   <script src="/i18n.js"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4013882237998851" crossorigin="anonymous"></script>
 </head>
 <body>
 {header_html(section)}
