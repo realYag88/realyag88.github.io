@@ -477,6 +477,10 @@ def post_page(post, posts, header_html, footer):
       </div>{rel_html}
       <a class="back-link note-back" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
     </article>
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4013882237998851" data-ad-slot="8439946263" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
+    </div>
   </main>
 
 """ + footer + "</body>\n</html>\n")

@@ -638,3 +638,8 @@ a.note-tag:hover { color: var(--accent); }
   .note h1 { font-size: 34px; }
   .prose { font-size: 16.5px; }
 }
+
+/* 広告(AdSense)。広告が出ない間は場所を取らない */
+.ad-slot { margin: 40px 0 8px; }
+ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }

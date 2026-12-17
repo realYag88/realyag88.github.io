@@ -248,6 +248,10 @@ def page_html(section, it):
 {section_html("主な機能", "Features", feats, feats_en)}
 {spec}
     </article>
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4013882237998851" data-ad-slot="8439946263" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
+    </div>
   </main>
 
   <footer class="wrap site-footer">
