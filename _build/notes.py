@@ -57,7 +57,7 @@ SITE = "https://caprame.com"
 PER_PAGE = 10  # 一覧の1ページに出す記事数
 
 # 英語表示の時のタグ名(ここにないタグはそのまま)
-TAG_EN = {"雑記": "Journal", "制作記": "Making of", "ツール": "Tools"}
+TAG_EN = {"雑記": "Journal", "制作記": "Making of", "ツール": "Tools", "ゲーム": "Games", "グッズ": "Goods"}
 
 IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 COPY_EXT = IMAGE_EXT | {".gif", ".mp4", ".webm", ".svg"}
