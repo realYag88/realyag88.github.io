@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "The Grail Hunter",
+    "desc": "剣とタロットの魔法で聖杯を探す、横スクロールアクションの試作版。",
+    "title_en": "The Grail Hunter",
+    "desc_en": "A prototype side-scrolling action game about searching for the Holy Grail with a sword and tarot magic.",
+    "page": "games/the-grail-hunter/",
+    "url": "https://caprame.com/TheGrailHunter/",
+    "image": "images/the-grail-hunter.jpg",
+    "color": "#0b1220"
+  },
+  {
     "title": "RING BREAK",
     "desc": "外向きの重力がかかる球で、中心から迫るリングを崩す円形のブロック崩し。",
     "title_en": "RING BREAK",
