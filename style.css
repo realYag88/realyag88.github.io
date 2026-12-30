@@ -643,3 +643,6 @@ a.note-tag:hover { color: var(--accent); }
 .ad-slot { margin: 40px 0 8px; }
 ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 .ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
+
+/* ----- 一覧ページの説明文 ----- */
+.lead:has(+ .list-intro) { padding-bottom: 4px; }
