@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ja" data-content-lang="ja">
+<html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-en="線を引いてからデッサンするためのビューアー | caprame">線を引いてからデッサンするためのビューアー | カプラメー</title>
+  <title data-en="A viewer for drawing with composition lines | caprame">線を引いてからデッサンするためのビューアー | カプラメー</title>
   <meta name="description" content="デッサンの練習用に「Film study viewer」を作った時の話です。">
   <meta name="theme-color" content="#f4f1ea">
   <link rel="canonical" href="https://caprame.com/notes/film-study-viewer/">
@@ -11,7 +11,7 @@
   <meta property="og:description" content="デッサンの練習用に「Film study viewer」を作った時の話です。">
   <meta property="og:url" content="https://caprame.com/notes/film-study-viewer/">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="play.webp">
+  <meta property="og:image" content="https://caprame.com/notes/film-study-viewer/play.webp">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,21 +49,21 @@
   <main class="wrap">
     <article class="note">
       <a class="back-link" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
-      <h1>線を引いてからデッサンするためのビューアー</h1>
+      <h1 data-en="A viewer for drawing with composition lines">線を引いてからデッサンするためのビューアー</h1>
       <p class="note-meta">
         <time datetime="2026-12-30">2026.12.30</time>
-        <span class="note-tags"><a class="note-tag" href="/notes.html?tag=%E5%88%B6%E4%BD%9C%E8%A8%98">制作記</a><a class="note-tag" href="/notes.html?tag=%E3%83%84%E3%83%BC%E3%83%AB">ツール</a></span>
+        <span class="note-tags"><a class="note-tag" href="/notes.html?tag=%E5%88%B6%E4%BD%9C%E8%A8%98"><span data-en="Making of">制作記</span></a><a class="note-tag" href="/notes.html?tag=%E3%83%84%E3%83%BC%E3%83%AB"><span data-en="Tools">ツール</span></a></span>
       </p>
-      <div class="prose" lang="ja">
+      <div class="prose" lang="ja" data-lang-block="ja">
 <p>デッサンの練習用に、Film study viewerというツールを作りました。登録した画像を、決めた秒数で切り替えながら表示します。</p>
 <p>普段からデッサンの練習をしていて、その横に置いておける道具が欲しかったのがきっかけです。</p>
-<figure><img alt="走る馬の画像と、残り時間のゲージが出ている再生中の画面" src="play.webp"></figure>
+<figure><img loading="lazy" decoding="async" alt="走る馬の画像と、残り時間のゲージが出ている再生中の画面" src="/notes/film-study-viewer/play.webp"></figure>
 <h2>分割線</h2>
 <p>画像の上に、半透明の線を重ねられます。</p>
 <p>線は枠、交差線、対角線の3種類です。別々に出したり消したりできて、色と太さも変えられます。最初の色は、枠が水色、交差線がオレンジ、対角線が薄い黄色です。</p>
 <p>描く時に全体のバランスを取りやすいので、この機能が一番便利です。</p>
-<figure><img alt="分割線を出していない画面" src="line-off.webp"></figure>
-<figure><img alt="同じ画像に、枠と交差線と対角線を重ねた画面" src="line-on.webp"></figure>
+<figure><img loading="lazy" decoding="async" alt="分割線を出していない画面" src="/notes/film-study-viewer/line-off.webp"></figure>
+<figure><img loading="lazy" decoding="async" alt="同じ画像に、枠と交差線と対角線を重ねた画面" src="/notes/film-study-viewer/line-on.webp"></figure>
 <h2>PCからスマホへ</h2>
 <p>最初に作ったのはWindows用で、名前もCroquis Timerでした。</p>
 <p>見た目は白くて、とにかく無駄のない画面にしたかった。画像と残り時間のゲージだけを残す表示もあります。</p>
@@ -74,6 +74,26 @@
 <p><a href="/tools/film-study-viewer/">Film study viewerの説明ページ</a></p>
 <p>※この記事の画像はMidjourneyで作ったサンプルです。</p>
       </div>
+      <div class="prose" lang="en" data-lang-block="en">
+<p>I made a tool called Film study viewer for my drawing practice. It shows the images you load, one after another, and switches them after a set number of seconds.</p>
+<p>I practice drawing regularly, and I wanted something to keep next to me while I do it.</p>
+<figure><img loading="lazy" decoding="async" alt="Film study viewer playing an image of a running horse, with a bar showing the time left" src="/notes/film-study-viewer/play.webp"></figure>
+<h2>Composition lines</h2>
+<p>You can put semi-transparent lines over the image.</p>
+<p>There are three kinds: a frame, a grid and diagonals. Each one turns on and off separately, and you can change the color and thickness. By default the frame is cyan, the grid is orange and the diagonals are pale yellow.</p>
+<p>They make it easier to get the overall balance right, so this is the feature I find most useful.</p>
+<figure><img loading="lazy" decoding="async" alt="The viewer with the lines turned off" src="/notes/film-study-viewer/line-off.webp"></figure>
+<figure><img loading="lazy" decoding="async" alt="The same image with the frame, grid and diagonals on top" src="/notes/film-study-viewer/line-on.webp"></figure>
+<h2>From PC to phone</h2>
+<p>The first version was for Windows, and it was called Croquis Timer.</p>
+<p>I wanted a plain white screen with nothing extra on it. You can also hide everything except the image and the time bar.</p>
+<p>Later I made one that runs in a phone browser. Your images are stored on your own device.</p>
+<h2>Studio Ghibli stills</h2>
+<p>I often practice with <a href="https://www.ghibli.jp/info/013344/" target="_blank" rel="noopener">the stills Studio Ghibli has put on its official site</a>. They say you're free to use them "within the bounds of common sense." I'm grateful for that.</p>
+<p>I recently added English to the tool.</p>
+<p><a href="/tools/film-study-viewer/">About Film study viewer</a></p>
+<p><em>The images in this post are samples made with Midjourney.</em></p>
+      </div>
       <section class="note-related">
         <h2 data-en="Related">関連する記事</h2>
         <ul class="note-cards">
@@ -83,7 +103,7 @@
               <time datetime="2026-12-30">2026.12.30</time>
               <span class="note-title">パドルを伸ばすと不利にもなるブロック崩し</span>
               <span class="note-excerpt">円形のブロック崩し「RING BREAK」を作った時の話です。</span>
-              <span class="note-tags"><span class="note-tag">制作記</span><span class="note-tag">ゲーム</span></span>
+              <span class="note-tags"><span class="note-tag"><span data-en="Making of">制作記</span></span><span class="note-tag">ゲーム</span></span>
             </span>
             <img class="note-thumb" src="/notes/ring-break/play.webp" alt="" loading="lazy" decoding="async">
           </a>
@@ -94,7 +114,7 @@
               <time datetime="2026-12-11">2026.12.11</time>
               <span class="note-title">筋トレキャットくんのロンT</span>
               <span class="note-excerpt">筋トレのモチベーションを上げるために作ったマスコットキャラクターを、SUZURIでロンTにしました。</span>
-              <span class="note-tags"><span class="note-tag">制作記</span><span class="note-tag">グッズ</span></span>
+              <span class="note-tags"><span class="note-tag"><span data-en="Making of">制作記</span></span><span class="note-tag">グッズ</span></span>
             </span>
             <img class="note-thumb" src="https://lens.suzuri.jp/v3/1024x1024/long-sleeve-t-shirt/s/black/front/21642325/1796841010-1792x2688.png.1.1131+0.0485+0.0.webp?h=cd5d3b45e13eaac0105ecce3678b76cd547b3490&amp;printed=true" alt="" loading="lazy" decoding="async">
           </a>

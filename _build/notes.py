@@ -26,6 +26,11 @@ Notes(ブログ)のページを作ります。build.py から呼ばれるので�
     (_notes/media の元画像からも消す)
   ・一覧のサムネイルには本文の最初の画像を使う
 
+■ 英語版(任意)
+  _notes/〇〇/index.en.md(または _notes/〇〇.en.md)を置くと、JA/EN の切り替えで
+  題名・説明・本文が英語になる。先頭の項目は title と description だけでよい。
+  URL と画像は日本語版と共通。置かなければ英語表示でも本文は日本語のまま。
+
 ■ 消した記事のページ(notes/〇〇/)は次の組み立てで自動的に消える
 """
 import datetime
@@ -52,7 +57,7 @@ SITE = "https://caprame.com"
 PER_PAGE = 10  # 一覧の1ページに出す記事数
 
 # 英語表示の時のタグ名(ここにないタグはそのまま)
-TAG_EN = {"雑記": "Journal"}
+TAG_EN = {"雑記": "Journal", "制作記": "Making of", "ツール": "Tools"}
 
 IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 COPY_EXT = IMAGE_EXT | {".gif", ".mp4", ".webm", ".svg"}
@@ -149,11 +154,11 @@ def render_body(md_text, slug):
 
     # 相対パスの画像は記事のフォルダを指すように
     def fix_src(m):
-        src = m.group(1)
+        attrs, src = m.group(1), m.group(2)
         if not re.match(r"(https?:)?/", src):
             src = f"/notes/{slug}/{src}"
-        return f'<img loading="lazy" decoding="async" src="{src}"'
-    body = re.sub(r'<img src="([^"]*)"', fix_src, body)
+        return f'<img loading="lazy" decoding="async"{attrs} src="{src}"'
+    body = re.sub(r'<img((?:\s+(?!src=)[\w-]+="[^"]*")*)\s+src="([^"]*)"', fix_src, body)
 
     # 画像だけの段落は図にする(title があればキャプション)
     def to_figure(m):
@@ -191,6 +196,8 @@ def load_posts():
             md_path, base, asset_dir = os.path.join(path, "index.md"), name, path
             if not os.path.exists(md_path):
                 continue
+        elif name.endswith(".en.md"):  # 英語版は日本語の記事と一緒に読む
+            continue
         elif name.endswith(".md"):
             md_path, base, asset_dir = path, name[:-3], None
         else:
@@ -203,9 +210,17 @@ def load_posts():
             continue
         slug = make_slug(base, date)
         body = render_body(text, slug)
+        en = None
+        en_path = md_path[:-3] + ".en.md"
+        if os.path.exists(en_path):
+            with open(en_path, encoding="utf-8") as f:
+                en_meta, en_text = parse_front(f.read())
+            en_body = render_body(en_text, slug)
+            en = {"title": str(en_meta.get("title") or meta.get("title") or base), "body": en_body,
+                  "desc": str(en_meta.get("description") or "").strip() or plain_text(en_body)}
         first_img = re.search(r'<img [^>]*src="([^"]+)"', body)
         posts.append({
-            "slug": slug, "title": str(meta.get("title") or base), "date": date,
+            "slug": slug, "title": str(meta.get("title") or base), "date": date, "en": en,
             "tags": to_tags(meta.get("tags")), "body": body,
             "desc": str(meta.get("description") or "").strip() or plain_text(body),
             # image を書いた記事はそれを一覧のサムネイルとSNSの画像に使う
@@ -304,6 +319,11 @@ def head(title_ja, title_en, desc, url, og_type="website", image="", content_lan
 """
 
 
+def en_attr(p, key):
+    """英語版がある記事だけ data-en を付ける"""
+    return f' data-en="{esc(p["en"][key])}"' if p["en"] else ""
+
+
 def card(p):
     tags = "".join(f'<span class="note-tag">{tag_label(t)}</span>' for t in p["tags"])
     thumb = ""
@@ -313,8 +333,8 @@ def card(p):
           <a class="note-card{' has-thumb' if thumb else ''}" href="/notes/{p['slug']}/">
             <span class="note-card-text">
               <time datetime="{p['date'].isoformat()}">{date_str(p['date'])}</time>
-              <span class="note-title">{esc(p['title'])}</span>
-              <span class="note-excerpt">{esc(p['desc'])}</span>
+              <span class="note-title"{en_attr(p, 'title')}>{esc(p['title'])}</span>
+              <span class="note-excerpt"{en_attr(p, 'desc')}>{esc(p['desc'])}</span>
               <span class="note-tags">{tags}</span>
             </span>{thumb}
           </a>
@@ -429,7 +449,7 @@ def list_page(posts, header_html, footer):
     return (head("Notes", "Notes", "Tipsと雑記", f"{SITE}/notes.html")
             + header_html("notes", page_is_list=True)
             + f"""
-  <p class="wrap lead" data-en="Tips and miscellaneous notes, written in Japanese">Tipsと雑記</p>
+  <p class="wrap lead" data-en="Tips and miscellaneous notes, mostly in Japanese">Tipsと雑記</p>
 
   <main class="wrap">
     <div class="notes">
@@ -461,20 +481,31 @@ def post_page(post, posts, header_html, footer):
 {chr(10).join(card(p) for p in rel)}
         </ul>
       </section>"""
-    return (head(post["title"], post["title"], post["desc"], url, "article", image, content_lang=True)
+    en = post["en"]
+    if en:
+        prose = f"""      <div class="prose" lang="ja" data-lang-block="ja">
+{post['body']}
+      </div>
+      <div class="prose" lang="en" data-lang-block="en">
+{en['body']}
+      </div>"""
+    else:
+        prose = f"""      <div class="prose" lang="ja">
+{post['body']}
+      </div>"""
+    return (head(post["title"], en["title"] if en else post["title"], post["desc"], url, "article", image,
+                 content_lang=not en)
             + header_html("notes")
             + f"""
   <main class="wrap">
     <article class="note">
       <a class="back-link" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
-      <h1>{esc(post['title'])}</h1>
+      <h1{en_attr(post, 'title')}>{esc(post['title'])}</h1>
       <p class="note-meta">
         <time datetime="{post['date'].isoformat()}">{date_str(post['date'])}</time>
         <span class="note-tags">{tags}</span>
       </p>
-      <div class="prose" lang="ja">
-{post['body']}
-      </div>{rel_html}
+{prose}{rel_html}
       <a class="back-link note-back" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
     </article>
     <div class="ad-slot">
