@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja" data-content-lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="パドルを伸ばすと不利にもなるブロック崩し | caprame">パドルを伸ばすと不利にもなるブロック崩し | カプラメー</title>
+  <meta name="description" content="円形のブロック崩し「RING BREAK」を作った時の話です。">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="canonical" href="https://caprame.com/notes/ring-break/">
+  <meta property="og:title" content="パドルを伸ばすと不利にもなるブロック崩し | カプラメー">
+  <meta property="og:description" content="円形のブロック崩し「RING BREAK」を作った時の話です。">
+  <meta property="og:url" content="https://caprame.com/notes/ring-break/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://caprame.com/notes/ring-break/play.webp">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/i18n.js"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4013882237998851" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="wrap site-header">
+    <a class="brand" href="/">
+      <img class="brand-eye" src="/logo.svg" alt="">
+      <span class="brand-text">
+        <span class="brand-name">カプラメー</span>
+        <span class="brand-sub">CAPRAME</span>
+      </span>
+    </a>
+    <div class="header-right">
+      <nav class="tabs" aria-label="カテゴリ">
+        <a class="tab" href="/">Tools</a>
+        <a class="tab" href="/games.html">Games</a>
+        <a class="tab" href="/notes.html" aria-current="true">Notes</a>
+        <a class="tab" href="/about.html">About</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ja" aria-pressed="true">JA</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="icon-link" href="https://x.com/_caprame_" rel="me noopener" target="_blank" aria-label="X（@_caprame_）">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="note">
+      <a class="back-link" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
+      <h1>パドルを伸ばすと不利にもなるブロック崩し</h1>
+      <p class="note-meta">
+        <time datetime="2026-12-30">2026.12.30</time>
+        <span class="note-tags"><a class="note-tag" href="/notes.html?tag=%E5%88%B6%E4%BD%9C%E8%A8%98">制作記</a><a class="note-tag" href="/notes.html?tag=%E3%82%B2%E3%83%BC%E3%83%A0">ゲーム</a></span>
+      </p>
+      <div class="prose" lang="ja">
+<p>円形のブロック崩し、RING BREAKを作りました。AIでゲームが作れるようになってきて、頭にあるアイデアを外注する感覚で形にできるので、なにか作りたかったからです。</p>
+<h2>頭を使わないゲーム</h2>
+<p>ショート動画が流行っているので、ゲームも電車やお風呂場で、頭を使わずに直感で遊びたい人が多いんじゃないかと思いました。ただの推測です。</p>
+<p>それでブロック崩しにしました。見ればやることが分かります。</p>
+<p>ただ、従来のブロック崩しと同じものを作っても仕方ないので、盤面を円にしています。球には外向きの重力がかかっていて、中心から新しいリングが次々に出てきます。パドルは盤面の外側を回ります。</p>
+<div class="note-grid note-grid-1">
+<img loading="lazy" decoding="async" src="/notes/ring-break/play.webp" alt="RING BREAKのプレイ画面" width="786" height="1518">
+</div>
+
+<h2>舵輪</h2>
+<p>パドルは、画面下の舵輪を回して動かします。近未来っぽいUIにアナログな舵輪が組み合わさったら面白そうだったので、こうしました。</p>
+<h2>パドルは長ければいいわけでもない</h2>
+<p>パドルを伸ばすと、球は拾いやすくなります。</p>
+<p>でもRING BREAKにはボスがいて、攻撃がパドルに当たると残機が1つ減ります。長いパドルは、そのぶん攻撃にも当たりやすい。伸ばしたことがマイナスに働く時もあるのが、面白いと思っています。</p>
+<p>ボスは公開した5日後に足しました。今は中ボスが7体、ラスボスが4体います。</p>
+<figure><img alt="赤い線の攻撃が、長いパドルに向いているボス戦の画面" src="boss.webp"></figure>
+<h2>サメの船長</h2>
+<p>舵輪の横に、サメの船長を置いたことがあります。尾びれで立っていて、船長帽とセーラー服を着ています。喜んだり、がっかりしたり、あわてたりもします。</p>
+<p>異物感がすごかったので、その日のうちに外しました。</p>
+<figure><img alt="サメの船長のドット絵" src="shark.webp"></figure>
+<h2>まだ気になっている所</h2>
+<p>パドルが盤面の上半分にあると、操作が逆に感じます。今のところ、そのままにしています。</p>
+<p>今のバージョンはv0.9.4です。まだ足したり直したりしています。</p>
+<p><a href="/games/ring-break/">RING BREAKの説明ページ</a></p>
+      </div>
+      <section class="note-related">
+        <h2 data-en="Related">関連する記事</h2>
+        <ul class="note-cards">
+        <li data-tags="制作記|グッズ">
+          <a class="note-card has-thumb" href="/notes/kintore-cat/">
+            <span class="note-card-text">
+              <time datetime="2026-12-11">2026.12.11</time>
+              <span class="note-title">筋トレキャットくんのロンT</span>
+              <span class="note-excerpt">筋トレのモチベーションを上げるために作ったマスコットキャラクターを、SUZURIでロンTにしました。</span>
+              <span class="note-tags"><span class="note-tag">制作記</span><span class="note-tag">グッズ</span></span>
+            </span>
+            <img class="note-thumb" src="https://lens.suzuri.jp/v3/1024x1024/long-sleeve-t-shirt/s/black/front/21642325/1796841010-1792x2688.png.1.1131+0.0485+0.0.webp?h=cd5d3b45e13eaac0105ecce3678b76cd547b3490&amp;printed=true" alt="" loading="lazy" decoding="async">
+          </a>
+        </li>
+        </ul>
+      </section>
+      <a class="back-link note-back" href="/notes.html" data-en="← All notes">← Notes 一覧</a>
+    </article>
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4013882237998851" data-ad-slot="8439946263" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span class="footer-links">
+      <a href="/privacy.html" data-en="Privacy Policy">プライバシーポリシー</a>
+    </span>
+    <span>© 2026 caprame. All rights reserved.</span>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "991d75fb98894c599ec91ff6296ff0bf"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
