@@ -30,11 +30,11 @@
       },
       "en": {
         "title": "Film study viewer",
-        "tile": "A croquis practice viewer that switches reference images on a timer, with composition guide overlays.",
-        "lead": "A croquis practice viewer that switches reference images on a timer.",
+        "tile": "A viewer for film studies and gesture drawing that switches your reference images on a timer, with composition guide overlays.",
+        "lead": "A viewer for film studies and gesture drawing that switches your reference images on a timer.",
         "when": [],
         "howto": [
-          "Tap “画像を追加” (Add images) and pick your references. You can select several at once.",
+          "Tap “Add images” and pick your references. You can select several at once.",
           "In settings, choose the duration, order or shuffle, aspect ratio and more.",
           "Tap the screen to play or pause, and swipe left or right to move between images."
         ],

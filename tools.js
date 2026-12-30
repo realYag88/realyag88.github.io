@@ -8,7 +8,7 @@ const TOOLS = [
     "title": "Film study viewer",
     "desc": "参考画像を一定時間ごとに切り替えるクロッキー練習用のビューワー。分割線を表示できる。",
     "title_en": "Film study viewer",
-    "desc_en": "A croquis practice viewer that switches reference images on a timer, with composition guide overlays.",
+    "desc_en": "A viewer for film studies and gesture drawing that switches your reference images on a timer, with composition guide overlays.",
     "page": "tools/film-study-viewer/",
     "url": "https://caprame.com/FilmStudyViewer/",
     "image": "images/film-study-viewer.jpg",
