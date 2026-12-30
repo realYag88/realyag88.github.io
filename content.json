@@ -393,7 +393,7 @@
         ],
         "env": "スマホ・PCのブラウザ(インストール不要)",
         "data": "ベストスコアはこの端末のブラウザの中に保存されます。",
-        "language": "日本語のみ",
+        "language": "日本語・英語",
         "howto_label": "遊び方"
       },
       "en": {
@@ -413,7 +413,7 @@
         ],
         "env": "Phone and desktop browsers (no install)",
         "data": "Your best score is stored in this device's browser.",
-        "language": "Japanese only",
+        "language": "Japanese and English",
         "howto_label": "How to play"
       }
     },
