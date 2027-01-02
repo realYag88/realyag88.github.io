@@ -5,6 +5,16 @@
 */
 const GAMES = [
   {
+    "title": "Root of Avalon",
+    "desc": "隠れたパスワードを、カードで調べて相手より先に当てる推理対戦ゲーム。",
+    "title_en": "Root of Avalon",
+    "desc_en": "A deduction duel where you use cards to work out a hidden password before your opponent.",
+    "page": "games/root-of-avalon/",
+    "url": "https://caprame.com/root-of-avalon/",
+    "image": "images/root-of-avalon.jpg",
+    "color": "#10262a"
+  },
+  {
     "title": "RING BREAK",
     "desc": "外向きの重力がかかる球で、中心から迫るリングを崩す円形のブロック崩し。",
     "title_en": "RING BREAK",

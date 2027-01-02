@@ -314,6 +314,42 @@
   ],
   "games": [
     {
+      "slug": "root-of-avalon",
+      "url": "https://caprame.com/root-of-avalon/",
+      "image": "root-of-avalon.jpg",
+      "color": "#10262a",
+      "buttons": [
+        {
+          "kind": "open",
+          "href": "https://caprame.com/root-of-avalon/",
+          "ja": "遊ぶ",
+          "en": "Play"
+        }
+      ],
+      "ja": {
+        "title": "Root of Avalon",
+        "tile": "隠れたパスワードを、カードで調べて相手より先に当てる推理対戦ゲーム。",
+        "lead": "隠れたパスワードを、カードで調べて相手より先に当てる推理対戦ゲームです。\nCPU戦と、友達とのオンライン対戦ができます。",
+        "when": [],
+        "howto": [],
+        "features": [],
+        "env": "スマホ・PCのブラウザ(インストール不要)",
+        "data": "勝率と設定はこの端末のブラウザの中に保存されます。",
+        "language": "日本語のみ"
+      },
+      "en": {
+        "title": "Root of Avalon",
+        "tile": "A deduction duel where you use cards to work out a hidden password before your opponent.",
+        "lead": "A deduction duel where you use cards to work out a hidden password before your opponent.\nPlay against the CPU or online with a friend.",
+        "when": [],
+        "howto": [],
+        "features": [],
+        "env": "Phone and desktop browsers (no install)",
+        "data": "Your win rate and settings are stored in this device's browser.",
+        "language": "Japanese only"
+      }
+    },
+    {
       "slug": "ring-break",
       "url": "https://caprame.com/RingBreak/",
       "image": "ring-break.jpg",
